@@ -62,6 +62,8 @@ resource "google_project_iam_custom_role" "agentless_orchestrate" {
     "compute.disks.create",
     "compute.disks.delete",
     "compute.disks.list",
+    // Detach a snapshot schedule that a clone inherited from its source disk
+    "compute.disks.removeResourcePolicies",
     "compute.disks.setLabels",
     "compute.disks.use",
     "compute.instances.create",
